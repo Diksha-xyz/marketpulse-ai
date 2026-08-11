@@ -1,0 +1,162 @@
+date,ticker,headline,compound_score,sentiment
+2025-01-02,AAPL,Apple stock little changed in quiet trading session,0.0,Neutral
+2025-01-02,AAPL,Apple downgraded to 'hold' amid weakening demand,-0.4215,Bearish
+2025-01-03,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-01-06,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-01-07,AAPL,"Apple services revenue hits all-time high, boosting outlook",0.34,Bullish
+2025-01-07,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-01-07,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-01-08,AAPL,"Apple misses revenue estimates, shares drop in after-hours trade",-0.2023,Bearish
+2025-01-09,AAPL,Apple stock hits new high on AI feature rollout optimism,0.5423,Bullish
+2025-01-09,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-09,AAPL,Apple stock trades flat ahead of earnings report,0.0,Neutral
+2025-01-09,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-01-10,AAPL,Investors optimistic as Apple margins expand,0.5574,Bullish
+2025-01-10,AAPL,Apple announces date for next product event,0.0,Neutral
+2025-01-13,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-01-13,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-14,AAPL,Apple shares surge after strong quarterly earnings beat,0.6705,Bullish
+2025-01-14,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-01-15,AAPL,"Apple faces backlash over pricing, shares slide",0.296,Bullish
+2025-01-15,AAPL,"Apple reports disappointing China sales, stock under pressure",-0.6597,Bearish
+2025-01-15,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-01-16,AAPL,"Apple reports disappointing China sales, stock under pressure",-0.6597,Bearish
+2025-01-16,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-16,AAPL,Apple stock slides on chip supply shortage concerns,-0.25,Bearish
+2025-01-16,AAPL,Weak iPhone upgrade cycle drags Apple shares lower,-0.5574,Bearish
+2025-01-17,AAPL,"Apple misses revenue estimates, shares drop in after-hours trade",-0.2023,Bearish
+2025-01-20,AAPL,Strong iPhone upgrade cycle lifts Apple shares,0.6705,Bullish
+2025-01-20,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-21,AAPL,"Apple reports disappointing China sales, stock under pressure",-0.6597,Bearish
+2025-01-21,AAPL,Apple to hold annual shareholder meeting next month,0.0,Neutral
+2025-01-22,AAPL,Apple to report quarterly results next week,0.0,Neutral
+2025-01-22,AAPL,Investors worried as Apple services growth slows,0.1027,Bullish
+2025-01-22,AAPL,Apple stock trades flat ahead of earnings report,0.0,Neutral
+2025-01-23,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-23,AAPL,Apple stock declines amid supply chain disruption fears,-0.6486,Bearish
+2025-01-24,AAPL,Apple to hold annual shareholder meeting next month,0.0,Neutral
+2025-01-24,AAPL,"Apple reports disappointing China sales, stock under pressure",-0.6597,Bearish
+2025-01-24,AAPL,Apple shares fall after disappointing iPhone sales report,-0.25,Bearish
+2025-01-27,AAPL,Apple stock climbs on positive holiday sales data,0.743,Bullish
+2025-01-27,AAPL,"Apple reports better-than-expected China sales, stock rises",0.0,Neutral
+2025-01-27,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-01-28,AAPL,Apple announces bigger-than-expected share buyback program,0.296,Bullish
+2025-01-29,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-01-29,AAPL,Apple stock falls on reports of production cuts,-0.296,Bearish
+2025-01-30,AAPL,Analysts cut Apple price target citing demand concerns,-0.3818,Bearish
+2025-01-31,AAPL,Apple stock trades flat ahead of earnings report,0.0,Neutral
+2025-02-03,AAPL,"Apple faces backlash over pricing, shares slide",0.296,Bullish
+2025-02-04,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-02-04,AAPL,Apple stock slides on chip supply shortage concerns,-0.25,Bearish
+2025-02-04,AAPL,Investors optimistic as Apple margins expand,0.5574,Bullish
+2025-02-05,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-02-05,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-02-06,AAPL,Apple downgraded to 'hold' amid weakening demand,-0.4215,Bearish
+2025-02-06,AAPL,"Apple reports disappointing China sales, stock under pressure",-0.6597,Bearish
+2025-02-07,AAPL,Apple announces bigger-than-expected share buyback program,0.296,Bullish
+2025-02-10,AAPL,Apple updates developer guidelines for App Store,0.0,Neutral
+2025-02-10,AAPL,Apple releases minor software update for iPhone users,0.0,Neutral
+2025-02-11,AAPL,Apple shares surge after strong quarterly earnings beat,0.6705,Bullish
+2025-02-12,AAPL,Apple shares surge after strong quarterly earnings beat,0.6705,Bullish
+2025-02-12,AAPL,Apple stock slides on chip supply shortage concerns,-0.25,Bearish
+2025-02-12,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-02-12,AAPL,Wall Street turns cautious on Apple after soft China data,-0.1027,Bearish
+2025-02-13,AAPL,Apple stock falls on reports of production cuts,-0.296,Bearish
+2025-02-14,AAPL,Apple stock drops on weak quarterly guidance,-0.4404,Bearish
+2025-02-17,AAPL,Apple shares surge after strong quarterly earnings beat,0.6705,Bullish
+2025-02-17,AAPL,Apple stock falls on reports of production cuts,-0.296,Bearish
+2025-02-18,AAPL,Apple stock climbs on positive holiday sales data,0.743,Bullish
+2025-02-19,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-02-20,AAPL,Apple shares tumble on regulatory scrutiny in EU,0.296,Bullish
+2025-02-20,AAPL,Apple to hold annual shareholder meeting next month,0.0,Neutral
+2025-02-21,AAPL,"Apple reports better-than-expected China sales, stock rises",0.0,Neutral
+2025-02-21,AAPL,Apple releases minor software update for iPhone users,0.0,Neutral
+2025-02-24,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-02-25,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-02-25,AAPL,Apple stock climbs on positive holiday sales data,0.743,Bullish
+2025-02-26,AAPL,Analysts cut Apple price target citing demand concerns,-0.3818,Bearish
+2025-02-27,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-02-27,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-02-27,AAPL,Apple stock slips as antitrust lawsuit weighs on sentiment,-0.2263,Bearish
+2025-02-28,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-02-28,AAPL,Apple announces date for next product event,0.0,Neutral
+2025-03-03,AAPL,Weak iPhone upgrade cycle drags Apple shares lower,-0.5574,Bearish
+2025-03-04,AAPL,"Apple services revenue hits all-time high, boosting outlook",0.34,Bullish
+2025-03-05,AAPL,Analysts cut Apple price target citing demand concerns,-0.3818,Bearish
+2025-03-06,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-03-06,AAPL,Wall Street turns cautious on Apple after soft China data,-0.1027,Bearish
+2025-03-07,AAPL,Wall Street turns cautious on Apple after soft China data,-0.1027,Bearish
+2025-03-10,AAPL,Apple shares fall after disappointing iPhone sales report,-0.25,Bearish
+2025-03-10,AAPL,Apple shares fall after disappointing iPhone sales report,-0.25,Bearish
+2025-03-10,AAPL,Weak iPhone upgrade cycle drags Apple shares lower,-0.5574,Bearish
+2025-03-10,AAPL,"Apple faces backlash over pricing, shares slide",0.296,Bullish
+2025-03-11,AAPL,"Apple misses revenue estimates, shares drop in after-hours trade",-0.2023,Bearish
+2025-03-12,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-03-12,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-03-13,AAPL,"Apple misses revenue estimates, shares drop in after-hours trade",-0.2023,Bearish
+2025-03-14,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-03-14,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-03-14,AAPL,Investors optimistic as Apple margins expand,0.5574,Bullish
+2025-03-17,AAPL,Apple updates developer guidelines for App Store,0.0,Neutral
+2025-03-17,AAPL,"Apple reports better-than-expected China sales, stock rises",0.0,Neutral
+2025-03-18,AAPL,Apple stock jumps on record iPhone sales in holiday quarter,0.4019,Bullish
+2025-03-18,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-03-18,AAPL,Apple stock falls on reports of production cuts,-0.296,Bearish
+2025-03-18,AAPL,Apple shares tumble on regulatory scrutiny in EU,0.296,Bullish
+2025-03-19,AAPL,Apple stock trades flat ahead of earnings report,0.0,Neutral
+2025-03-20,AAPL,Apple announces bigger-than-expected share buyback program,0.296,Bullish
+2025-03-20,AAPL,Apple shares fall after disappointing iPhone sales report,-0.25,Bearish
+2025-03-21,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-03-24,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-03-25,AAPL,Apple stock hits new high on AI feature rollout optimism,0.5423,Bullish
+2025-03-25,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-03-26,AAPL,"Apple reports better-than-expected China sales, stock rises",0.0,Neutral
+2025-03-26,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-03-26,AAPL,Apple gains as new product launch exceeds expectations,0.34,Bullish
+2025-03-27,AAPL,Apple announces bigger-than-expected share buyback program,0.296,Bullish
+2025-03-27,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-03-27,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-03-28,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-03-28,AAPL,Apple releases minor software update for iPhone users,0.0,Neutral
+2025-03-31,AAPL,Apple stock rallies as supply chain concerns ease,0.3612,Bullish
+2025-03-31,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-03-31,AAPL,Apple publishes annual environmental impact report,0.0,Neutral
+2025-04-01,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-04-01,AAPL,Apple stock drops on weak quarterly guidance,-0.4404,Bearish
+2025-04-02,AAPL,Strong iPhone upgrade cycle lifts Apple shares,0.6705,Bullish
+2025-04-03,AAPL,Apple to participate in upcoming tech trade show,0.0,Neutral
+2025-04-04,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-04-04,AAPL,Apple stock declines amid supply chain disruption fears,-0.6486,Bearish
+2025-04-07,AAPL,"Apple reports better-than-expected China sales, stock rises",0.0,Neutral
+2025-04-08,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-04-09,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-04-10,AAPL,Apple downgraded to 'hold' amid weakening demand,-0.4215,Bearish
+2025-04-11,AAPL,Apple upgraded to 'buy' by major brokerage,0.0,Neutral
+2025-04-11,AAPL,Apple to report quarterly results next week,0.0,Neutral
+2025-04-11,AAPL,Apple stock slips as antitrust lawsuit weighs on sentiment,-0.2263,Bearish
+2025-04-11,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-04-14,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-04-14,AAPL,Apple stock falls on reports of production cuts,-0.296,Bearish
+2025-04-15,AAPL,Apple shares fall after disappointing iPhone sales report,-0.25,Bearish
+2025-04-15,AAPL,Analysts cut Apple price target citing demand concerns,-0.3818,Bearish
+2025-04-15,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-04-16,AAPL,Apple partners with local university on research program,0.0,Neutral
+2025-04-16,AAPL,"Apple beats revenue estimates, shares pop in after-hours trade",0.296,Bullish
+2025-04-17,AAPL,Analysts raise Apple price target on robust demand,0.2263,Bullish
+2025-04-18,AAPL,Apple downgraded to 'hold' amid weakening demand,-0.4215,Bearish
+2025-04-21,AAPL,Apple announces bigger-than-expected share buyback program,0.296,Bullish
+2025-04-22,AAPL,Apple confirms leadership team unchanged for coming year,0.0,Neutral
+2025-04-22,AAPL,Apple stock declines amid supply chain disruption fears,-0.6486,Bearish
+2025-04-23,AAPL,Apple stock slips as antitrust lawsuit weighs on sentiment,-0.2263,Bearish
+2025-04-23,AAPL,Apple to hold annual shareholder meeting next month,0.0,Neutral
+2025-04-23,AAPL,"Apple faces backlash over pricing, shares slide",0.296,Bullish
+2025-04-23,AAPL,Apple shares tumble on regulatory scrutiny in EU,0.296,Bullish
+2025-04-24,AAPL,"Apple misses revenue estimates, shares drop in after-hours trade",-0.2023,Bearish
+2025-04-24,AAPL,Weak iPhone upgrade cycle drags Apple shares lower,-0.5574,Bearish
+2025-04-25,AAPL,Apple shares surge after strong quarterly earnings beat,0.6705,Bullish
+2025-04-25,AAPL,Investors optimistic as Apple margins expand,0.5574,Bullish
+2025-04-25,AAPL,Apple stock climbs on positive holiday sales data,0.743,Bullish
+2025-04-28,AAPL,Apple releases minor software update for iPhone users,0.0,Neutral
+2025-04-29,AAPL,Apple executive to speak at industry conference,0.0,Neutral
+2025-04-30,AAPL,Analysts cut Apple price target citing demand concerns,-0.3818,Bearish
+2025-04-30,AAPL,"Apple faces backlash over pricing, shares slide",0.296,Bullish
